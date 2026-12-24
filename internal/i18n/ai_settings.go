@@ -186,6 +186,7 @@ type AISettingsMessages struct {
 	ModelUse               string
 	ModelDelete            string
 	ModelDeleteInUse       string
+	ModelDeleteCLIDefault  string
 	ModelEnabled           string // accessible name of a model's switch
 	ModelAddPH             string
 	ModelAdd               string
@@ -194,6 +195,7 @@ type AISettingsMessages struct {
 	ModelSearchPH          string
 	ModelsSearchEmpty      string
 	ModelsFetchOffTip      string // why the refresh button is disabled
+	ModelsEmptyManual      string // empty list while discovery is off
 	ModelsClearAll         string // button emptying the provider's model list
 
 	// Model filtering and sorting
