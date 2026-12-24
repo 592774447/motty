@@ -51,41 +51,46 @@ type AISettingsMessages struct {
 	// The route each protocol is sent to, shown under the choice.
 	FormFormatChatRoute      string
 	FormFormatResponsesRoute string
-	FormPreset               string
-	FormPresetCustom         string
-	FormBaseURL              string
-	FormBaseURLOpenAI        string // placeholder: the official default
-	FormBaseURLClaude        string
-	FormModelsURL            string
-	FormModelsURLPH          string
-	FormProxy                string
-	FormProxyPH              string
-	FormProxyHelp            string
-	FormProxySaved           string
-	FormKey                  string
-	FormKeyPH                string
-	FormKeySaved             string
-	FormSave                 string
-	FormAdd                  string
-	ErrFormName              string
-	ErrFormBaseURL           string
-	ErrFormModelsURL         string
-	ErrFormProxyURL          string
-	ErrFormKey               string
-	ErrFormSaveFmt           string
-	ErrModelName             string
-	ErrModelNotChat          string
-	CLIPath                  string
-	CLIPathDefault           string
-	CLIPathDetected          string
-	CLIPathNotFound          string
-	CLIFormDescription       string
-	CLIDefaultModel          string
-	CLIModelsNote            string
-	CLIModelsUnsupported     string
-	CLIModelsFetchedFmt      string
-	CLIErrModels             string
-	CodexModelsUnavailable   string
+	// Whether the provider's model catalog may be fetched at all.
+	FormAutoModels         string
+	FormAutoModelsOn       string
+	FormAutoModelsOff      string
+	FormAutoModelsHelp     string
+	FormPreset             string
+	FormPresetCustom       string
+	FormBaseURL            string
+	FormBaseURLOpenAI      string // placeholder: the official default
+	FormBaseURLClaude      string
+	FormModelsURL          string
+	FormModelsURLPH        string
+	FormProxy              string
+	FormProxyPH            string
+	FormProxyHelp          string
+	FormProxySaved         string
+	FormKey                string
+	FormKeyPH              string
+	FormKeySaved           string
+	FormSave               string
+	FormAdd                string
+	ErrFormName            string
+	ErrFormBaseURL         string
+	ErrFormModelsURL       string
+	ErrFormProxyURL        string
+	ErrFormKey             string
+	ErrFormSaveFmt         string
+	ErrModelName           string
+	ErrModelNotChat        string
+	CLIPath                string
+	CLIPathDefault         string
+	CLIPathDetected        string
+	CLIPathNotFound        string
+	CLIFormDescription     string
+	CLIDefaultModel        string
+	CLIModelsNote          string
+	CLIModelsUnsupported   string
+	CLIModelsFetchedFmt    string
+	CLIErrModels           string
+	CodexModelsUnavailable string
 
 	CLIAuthTitle            string
 	CLIAuthLogin            string
@@ -180,7 +185,6 @@ type AISettingsMessages struct {
 	ModelDefault           string
 	ModelUse               string
 	ModelDelete            string
-	ModelDeleteManualOnly  string
 	ModelDeleteInUse       string
 	ModelEnabled           string // accessible name of a model's switch
 	ModelAddPH             string
@@ -189,6 +193,8 @@ type AISettingsMessages struct {
 	ModelCollapse          string
 	ModelSearchPH          string
 	ModelsSearchEmpty      string
+	ModelsFetchOffTip      string // why the refresh button is disabled
+	ModelsClearAll         string // button emptying the provider's model list
 
 	// Model filtering and sorting
 	ModelFilterAll       string
@@ -271,6 +277,9 @@ type AISettingsMessages struct {
 	ClearTitle              string
 	ClearBody               string
 	ClearConfirm            string
+	ClearModelsTitle        string
+	ClearModelsBodyFmt      string
+	ClearModelsConfirm      string
 
 	// External access.
 	MCPEnable          string
